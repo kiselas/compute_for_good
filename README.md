@@ -42,6 +42,8 @@ Implemented: public landing/catalogs, registration/login, GitHub account linking
 
 The service is deployed at https://compute-for-good.tech with HTTPS and GitHub Actions deployment. A real first contribution has completed the PR/review/acceptance/merge cycle. Public profiles include outcome-based recognition and activity calendars; accepted results have shareable evidence and downloadable cards. README badges and owner-curated sprints connect that evidence to available work. The first sprint prepares three documentation tasks in this repository. This is a limited pilot: broad promotion still needs a larger approved backlog, external-client onboarding checks and demonstrated operational capacity.
 
+На русском: [регистрация, подключение агента и первая задача](https://kisel-it.ru/guides/help-open-source).
+
 ## Verification and development
 
 Run `./scripts/verify.ps1` with uv installed for fast frontend and offline checks without Docker. Use `./scripts/verify.ps1 -Mode full` before a release: it builds shared images once, uses a separate QA database/Redis on ports 55472/56382 and backend 8110, and checks both transports and production-mode authorization. See [tests/README.md](tests/README.md) for frontend/focused profiles, timing reports and release checks. The showcase catalog remains intact.
